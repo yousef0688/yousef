@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>a</title>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="hi2.css">
+</head>
+<body>
+
+    <div class="hi99">
+        <i id="theme-toggle" class="ri-sun-line"></i> <!-- أيقونة الشمس -->
+    </div>
+
+    <div class="content">
+        <div class="main">
+            <div class="header">
+                <ul>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Login</a></li>
+                    <li><a href="#">Register</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="content2">
+        <div class="header2">
+            <div class="text">
+                <img src="1.jpg" alt="">
+            </div>    
+        </div>
+    </div>
+    <div class="content3">
+        <div class="header3">
+            <div class="text3">
+               <!-- 🖥️ كلية تكنولوجيا المعلومات -->
+<label for="it-major">كلية تكنولوجيا المعلومات:</label>
+<select name="it-major" id="it-major">
+  <option value="">اختر تخصص تكنولوجيا المعلومات</option>
+  <option value="cs">علوم الحاسوب (Computer Science)</option>
+  <option value="se">هندسة البرمجيات (Software Engineering)</option>
+  <option value="is">نظم المعلومات (Information Systems)</option>
+  <option value="it">تكنولوجيا المعلومات (Information Technology)</option>
+  <option value="ai">الذكاء الاصطناعي (Artificial Intelligence)</option>
+  <option value="cyber">الأمن السيبراني (Cybersecurity)</option>
+  <option value="networks">شبكات الحاسوب (Computer Networks)</option>
+  <option value="data-science">علم البيانات (Data Science)</option>
+  <option value="web-dev">تطوير الويب (Web Development)</option>
+  <option value="mobile-dev">تطوير تطبيقات الموبايل (Mobile Development)</option>
+  <option value="cloud">الحوسبة السحابية (Cloud Computing)</option>
+  <option value="iot">إنترنت الأشياء (Internet of Things)</option>
+  <option value="game-dev">تطوير الألعاب (Game Development)</option>
+  <option value="database">قواعد البيانات (Database Management)</option>
+  <option value="ml">تعلم الآلة (Machine Learning)</option>
+  <option value="ar-vr">الواقع المعزز والافتراضي (AR / VR)</option>
+  <option value="robotics">الروبوتات (Robotics)</option>
+  <option value="blockchain">البلوكشين (Blockchain Technology)</option>
+  <option value="uiux">تصميم واجهات وتجربة المستخدم (UI/UX Design)</option>
+  <option value="devops">عمليات التطوير المستمرة (DevOps)</option>
+</select>
+
+<br><br>
+
+<!-- ⚙️ كلية الهندسة -->
+<label for="eng-major">كلية الهندسة:</label>
+<select name="eng-major" id="eng-major">
+  <option value="">اختر تخصص الهندسة</option>
+  <option value="civil">الهندسة المدنية</option>
+  <option value="electrical">الهندسة الكهربائية</option>
+  <option value="mechanical">الهندسة الميكانيكية</option>
+  <option value="computer-engineering">هندسة الحاسوب</option>
+  <option value="industrial">الهندسة الصناعية</option>
+  <option value="chemical">الهندسة الكيميائية</option>
+  <option value="architectural">الهندسة المعمارية</option>
+  <option value="mechatronics">الميكاترونيكس</option>
+</select>
+
+<br><br>
+
+<!-- ⚖️ كلية الحقوق -->
+<label for="law-major">كلية الحقوق:</label>
+<select name="law-major" id="law-major">
+  <option value="">اختر تخصص الحقوق</option>
+  <option value="law">القانون العام</option>
+  <option value="private-law">القانون الخاص</option>
+  <option value="criminal-law">القانون الجنائي</option>
+  <option value="international-law">القانون الدولي</option>
+</select>
+
+<br><br>
+
+<!-- 📚 كلية الآداب -->
+<label for="arts-major">كلية الآداب:</label>
+<select name="arts-major" id="arts-major">
+  <option value="">اختر تخصص كلية الآداب</option>
+  <option value="arabic">اللغة العربية وآدابها</option>
+  <option value="english">اللغة الإنجليزية وآدابها</option>
+  <option value="translation">الترجمة</option>
+  <option value="history">التاريخ</option>
+  <option value="geography">الجغرافيا</option>
+  <option value="philosophy">الفلسفة</option>
+  <option value="sociology">علم الاجتماع</option>
+  <option value="psychology">علم النفس</option>
+  <option value="media">الإعلام</option>
+</select>
+
+           </div>    
+        </div>
+    </div>
+
+    <script>
+        document.getElementById("theme-toggle").addEventListener("click", function() {
+            document.body.classList.toggle("dark-mode");
+            
+            // تبديل الأيقونة بين الشمس والقمر
+            if (this.classList.contains("ri-sun-line")) {
+                this.classList.replace("ri-sun-line", "ri-moon-line");
+            } else {
+                this.classList.replace("ri-moon-line", "ri-sun-line");
+            }
+        });
+    </script>
+</body>
+</html>

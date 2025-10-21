@@ -1,0 +1,210 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth; /* تنعيم التمرير */
+}
+
+body {
+    background: linear-gradient(135deg, #d8d8d8, #f2f2f2); /* تدرج خفيف للخلفية */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* صندوق المحتوى */
+.content {
+    background-color: rgba(255, 255, 255, 0.4);
+    height: 50px;
+    width: 500px;
+    margin-top: 20px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* ظل لطيف */
+    backdrop-filter: blur(10px); /* تأثير زجاجي جميل */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.content:hover {
+    transform: translateY(-3px); /* حركة خفيفة عند المرور */
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* الهيدر */
+.header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+/* قائمة الروابط */
+.header ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    gap: 30px;
+}
+
+/* الروابط */
+.header a {
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    color: #333;
+    transition: 0.3s;
+    position: relative;
+}
+
+/* تأثير الخط السفلي عند المرور */
+.header a::after {
+    content: "";
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0%;
+    height: 2px;
+    background: #ff0000;
+    transition: width 0.3s ease;
+}
+
+.header a:hover {
+    color: #ff0000;
+}
+
+.header a:hover::after {
+    width: 100%;
+}
+
+/* تحسين للموبايل */
+@media (max-width: 600px) {
+    .content {
+        width: 90%;
+        height: auto;
+    }
+
+    .header ul {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+.text img {
+
+    width: 100%;
+    height: auto;
+    margin-top: 20px;
+    border-radius: 5px;
+        opacity: 1;
+    transition: opacity 3s ease;
+}
+.hi99  i{
+    width: auto;
+    height:auto;
+    border-radius: 20px;
+    background-color: rgb(255, 255, 255 , 0.4);
+    padding: 10px;
+}
+.hi99 img{
+    width: 100%;
+    height: auto;
+
+}
+.hi99 {
+
+margin:  25px 25px -55px auto;
+
+
+}
+.hi99  i:hover{
+    color: yellow;
+    transition: 0.9s;
+}
+/* الوضع الليلي */
+.dark-mode {
+  background: linear-gradient(135deg, #1a1a1a, #000000);
+  color: #fff;
+}
+
+.dark-mode .content {
+  background-color: rgba(50, 50, 50, 0.6);
+  box-shadow: 0 4px 15px rgba(255, 255, 255, 0.1);
+}
+
+.dark-mode .header a {
+  color: #fff;
+}
+
+.dark-mode .header a:hover {
+  color: #ffcc00;
+}
+
+.dark-mode .header a::after {
+  background: #ffcc00;
+}
+
+.dark-mode .hi99 i {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #ffcc00;
+}
+ body {
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+
+    h1 {
+      margin-bottom: 20px;
+      color: #0d47a1;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+    }
+
+    .college-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      width: 90%;
+      max-width: 1000px;
+    }
+
+    .college-card {
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      padding: 20px;
+      transition: all 0.3s ease;
+    }
+
+    .college-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    }
+
+    .college-card h2 {
+      color: #1565c0;
+      font-size: 20px;
+      margin-bottom: 15px;
+      text-align: center;
+    }
+
+    select {
+      width: 100%;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #90caf9;
+      font-size: 15px;
+      outline: none;
+      transition: 0.3s;
+    }
+
+    select:hover {
+      border-color: #1976d2;
+    }
